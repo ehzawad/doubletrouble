@@ -1,0 +1,1388 @@
+{
+  "source": "/home/synesis/ec-faq-bot/full_dataset/question_tag.csv",
+  "examples": {
+    "accepted_nid_types": {
+      "question": "ডাক ভোট দিতে এনআইডির কোন ভ্যারিয়েন্ট দরকার?"
+    },
+    "account_locked": {
+      "question": "একাউন্ট লক হয়ে গেলে কি করতে হবে?"
+    },
+    "account_locked_retrials": {
+      "question": "লক দেখাচ্ছে; আনলক টাইম কি ফিক্সড?"
+    },
+    "account_locked_unlock_request": {
+      "question": "লগইন লকড হয়ে গেছে, কি দ্রুত ওপেন করবেন?"
+    },
+    "address_cahgne_but_no_post_office_or_office_code": {
+      "question": "নতুন ঠিকানার ডাকঘর ও কোড অজানা—পদ্ধতি কী?"
+    },
+    "address_change_card_download_process": {
+      "question": "ঠিকানা বদলে e-NID ডাউনলোড অসম্ভব কেন হচ্ছে?"
+    },
+    "address_change_counselor_chairperson_signature": {
+      "question": "ঠিকানা পরিবর্তনের ফর্মে কার সই নিতে হয়—চেয়ারম্যান না কাউন্সিলর?"
+    },
+    "address_change_online_new": {
+      "question": "নেটে ঠিকানা আপডেট করা কি সম্ভব?"
+    },
+    "address_change_sms_to_mobile_how_many_days_to_get_approved": {
+      "question": "ঠিকানা সংশোধন করেছি, এসএমএস কনফার্মেশন—কবে অনুমোদন পাব?"
+    },
+    "after_success_login_button": {
+      "question": "সব শেষ—পোস্টাল ভোট BD অ্যাপে এখন কী করবো?"
+    },
+    "age_and_dob_correction": {
+      "question": "কিভাবে আমার বয়স পরিবর্তন করতে পারি?"
+    },
+    "agent_calling": {
+      "question": "একজন এজেন্টকে দিন"
+    },
+    "all_documents_correct_but_application_rejected_why": {
+      "question": "ফাইলিং ঠিক, প্রমাণ ঠিক—তবু বাতিল কেন?"
+    },
+    "app_download_sources": {
+      "question": "'Postal Vote BD' অ্যাপ কোথায় পাব?"
+    },
+    "app_language_change": {
+      "question": "English থেকে বাংলা সুইচের পদ্ধতি কী?"
+    },
+    "app_not_opening_troubleshoot": {
+      "question": "পোস্টাল ভোট বিডি অ্যাপটা কেন খুলছে না?"
+    },
+    "app_requirements_internet_gps_vpn": {
+      "question": "PVBD চালাতে কি কি প্রাথমিক সেটআপ দরকার?"
+    },
+    "auto_logout_inactivity": {
+      "question": "আইডল টাইম পেরোলেই কি সেশন কেটে যায়?"
+    },
+    "ballot_envelope_postage_free": {
+      "question": "খামটা কি পোস্টেজ-ফ্রি?"
+    },
+    "ballot_envelope_submission": {
+      "question": "ডাকভোটের খাম কোথায় জমা রাখব?"
+    },
+    "ballot_marking_instructions": {
+      "question": "ডাক ব্যালটে কি টিক সাইনই দিতে হবে?"
+    },
+    "ballot_packet_contents": {
+      "question": "ডাক ব্যালট পাউচে কী কী থাকে?"
+    },
+    "ballot_packing_instructions": {
+      "question": "ডাক ভোটপত্রের মোড়ক ও খাম-ব্যবহারের ধাপগুলো কী?"
+    },
+    "ballot_tracking_button_activation": {
+      "question": "বাটনটি গ্রে—কবে অপারেশনাল হবে?"
+    },
+    "ballot_tracking_definition": {
+      "question": "ballot tracking অপশনটি কীভাবে পরিচিত?"
+    },
+    "ballot_tracking_steps": {
+      "question": "ব্যালট ট্র্যাকিং ড্যাশবোর্ডে কী কী স্টেজ দেখায়?"
+    },
+    "birth_certificate_and_ssc_certificate_different_information": {
+      "question": "জন্ম সনদে টাইপ মিসটেক, এসএসসিতে ঠিক—ইসি কী করে?"
+    },
+    "birth_certificate_number_correct_or_add_document_new": {
+      "question": "BRN নম্বর বদলাতে কী কপি দরকার হয়?"
+    },
+    "birth_date_no_proof_model": {
+      "question": "কার্ডে DOB এ ত্রুটি, নথি নেই—উপায় কী?"
+    },
+    "birthplace_correction_new": {
+      "question": "NID জন্মস্থান সংশোধনে কী কী নথিপত্র চাই?"
+    },
+    "bkash_mfs_payment_process": {
+      "question": "বিকাশে কিভাবে ক্যাশ ইন করব?"
+    },
+    "blood_group_correction": {
+      "question": "রক্তের গ্রুপ কি আপডেট করা যায়?"
+    },
+    "call_center_bengali_support": {
+      "question": "পোস্টাল ভোট বিডি সাপোর্ট টিম কি বাংলা বুঝে?"
+    },
+    "camera_issue_registration": {
+      "question": "PVBD অ্যাপে সেলফি আপলোড না হলে কি পদক্ষেপ নেব?"
+    },
+    "card_avail_after_address_change": {
+      "question": "আপডেট ঠিকানার এনআইডি সংগ্রহে প্রথম ধাপ কী?"
+    },
+    "card_correction_fees": {
+      "question": "সংশোধনের ফি কত?"
+    },
+    "card_correction_fees_payment_reference_nid_number_query": {
+      "question": "ফি জমা দিতে কোন নম্বর লাগে?"
+    },
+    "card_correction_one_information_maximum_limit": {
+      "question": "কার্ড সংশোধনের সীমা কত?"
+    },
+    "card_correction_request_canceled_by_consumer_regarding_refund_fees": {
+      "question": "আবেদন না করে দিলে ফি কি রিভার্সিবল?"
+    },
+    "card_correction_request_failed_query_regarding_refund_fees": {
+      "question": "আবেদন বাতিল হলে ফিস ফেরত দেয় কি?"
+    },
+    "card_correction_request_failed_query_regarding_repayment_fees": {
+      "question": "বাতিলের পর নতুন আবেদন দিলে ফি কত হবে?"
+    },
+    "card_damaged_how_to_get_new_card": {
+      "question": "কার্ডটা শেষ, রি-ইস্যু কই করতে হয়?"
+    },
+    "card_information_correction": {
+      "question": "এনআইডিতে রেড নোটিস আসছে; কী করবো?"
+    },
+    "card_lock": {
+      "question": "কার্ড লক অবস্থায় কী করব?"
+    },
+    "card_lost_and_damaged_cost": {
+      "question": "ভোটার আইডি চুরি; ডুপ্লিকেটের ফি কত?"
+    },
+    "card_lost_new_card_fee": {
+      "question": "এনআইডি রিপ্রিন্ট ফি কত নেয়?"
+    },
+    "card_lost_no_info_how_to_get_new": {
+      "question": "ভোটার আইডি হারানো, ডিটেইলস নাই—এখন করণীয় কী?"
+    },
+    "card_reissue_fees": {
+      "question": "রি-ইস্যু ফি কত?"
+    },
+    "cell_phone_number_correct_or_add_document_new": {
+      "question": "ফোন এর নম্বর আপডেট করতে কি লাগে?"
+    },
+    "closing_statement": {
+      "question": "সমাপ্তি বক্তব্য"
+    },
+    "condition_for_foreign_voter": {
+      "question": "ওভারসিজ ভোট করার যোগ্যতার নিয়ম কী?"
+    },
+    "correction_application_current_status": {
+      "question": "সংশোধনী ফাইল কি হোল্ডে আছে?"
+    },
+    "correction_application_rejected_need_new_fee": {
+      "question": "নাকচের পরে রি-সাবমিশন ফি কি আবশ্যক?"
+    },
+    "correction_application_status": {
+      "question": "আবেদন দিয়েছি; ফলাফল কবে জানব?"
+    },
+    "correction_applied_but_no_category": {
+      "question": "category assign হয়নি—এখন কী?"
+    },
+    "correction_applied_more_correction_needed": {
+      "question": "আবেদন লকড; অতিরিক্ত সংশোধন লাগবে—সমাধান কী?"
+    },
+    "correction_fee_payment": {
+      "question": "এনআইডি কারেকশন ফি কিভাবে পে করবো?"
+    },
+    "correction_fee_submitted_but_balance_zero": {
+      "question": "ফি কাটার পরও ০ দেখালে কী করণীয়?"
+    },
+    "correction_messages_but_no_update_in_card_no_approve": {
+      "question": "আপডেট done, কার্ডে নেই; ১০৫-এ বলল এপ্রুভাল হয়নি—কী করণীয়?"
+    },
+    "correction_slip_lost_can_get_card": {
+      "question": "রসিদ নাই, এনআইডি কার্ড কিভাবে নেবো?"
+    },
+    "data_security_assurance": {
+      "question": "Postal Vote BD-তে আমার ডেটা কি প্রাইভেট থাকবে?"
+    },
+    "dead_people_id_card_update": {
+      "question": "মৃতের আইডি কার্ড সংশোধনের প্রক্রিয়া কি?"
+    },
+    "dislike_answer": {
+      "question": "উত্তর পছন্দ হয়নি"
+    },
+    "double_voter_registration_issue": {
+      "question": "ডেটা ম্যাচ পেয়ে কী করতে হবে?"
+    },
+    "dual_citizenship_certificate_of_which_countires_not_required_for_nid": {
+      "question": "NID করতে কারা dual citizenship সনদ ছাড়া যোগ্য?"
+    },
+    "educational_qualification_correction": {
+      "question": "NID-এ আমার এডুকেশন লেভেল ভুল—আবেদন কিভাবে করব?"
+    },
+    "eight_hours_time_up": {
+      "question": "আইডি ব্লক সমস্যা হলে করণীয় কী?"
+    },
+    "eligible_new_voter": {
+      "question": "হালনাগাদ কার্যক্রমে যারা ১৮+ কিন্তু নতুন  তারা কি আবেদন করতে পারে?"
+    },
+    "email_optional": {
+      "question": "Postal Vote BD-তে ইমেইল কি ঐচ্ছিক তথ্য?"
+    },
+    "face_verification_no_next_option": {
+      "question": "ফেস স্ক্যান পরবর্তী অপশনে যায় না—কেন এমন হয়?"
+    },
+    "faster_voter_registration": {
+      "question": "ঝটপট ভোটার হওয়া কি সম্ভব?"
+    },
+    "father_and_my_adress_different": {
+      "question": "পিতার ঠিকানা আলাদা, আমি কোথায় ভোটার হবো?"
+    },
+    "finderprint_adjudication_pending": {
+      "question": "আপডেটের পরও পেন্ডিং দেখালে কীভাবে সমাধান করবো?"
+    },
+    "fingerprint_error_info_not_found": {
+      "question": "বায়োমেট্রিক কনফার্ম না হলে কীভাবে এগোবো?"
+    },
+    "fingerprint_update_applied_not_approved": {
+      "question": "আঙুলের ছাপের স্ট্যাটাস কোথায় দেখবো?"
+    },
+    "font_problem_in_new_voter_registration_form": {
+      "question": "ভোটার ফর্ম প্রিন্ট আউটে হরফের বিকৃতি—কি করব?"
+    },
+    "foreign_address_entry_tips": {
+      "question": "Postal Vote BD-তে প্রবাসী ঠিকানা ফিলআপের নিয়মাবলি কী?"
+    },
+    "foreign_address_fields": {
+      "question": "PVBD-তে বিদেশী ঠিকানা লিখতে কোন কোন তথ্য আবশ্যক?"
+    },
+    "foreign_resident_action_after_biometrics_new": {
+      "question": "এম্বাসিতে NID বায়োমেট্রিকের পর কী করবো বলবেন?"
+    },
+    "foreign_resident_card_collection": {
+      "question": "বিদেশে এনআইডি হয়েছে, স্মার্ট কার্ড প্রাপ্তির পথ কী?"
+    },
+    "foreign_resident_card_picture_done__inquery_done_no_msg_new": {
+      "question": "বিদেশে আবেদন পাস হলেও এসএমএস না এলে কী করব?"
+    },
+    "foreign_resident_card_picture_done_not_inquery_from_upzilla_new": {
+      "question": "আমি প্রবাসী; ফটো দিয়েছি, কিন্তু তদন্ত হয়নি নাকি। এখন কী করব?"
+    },
+    "foreign_resident_card_registration_process": {
+      "question": "প্রবাসে থাকলে কি ভোটার নিবন্ধন করা যায়?"
+    },
+    "foreign_resident_card_registration_query_country_limitation": {
+      "question": "আবুধাবিতে কি এনআইডি সেবা আছে?"
+    },
+    "foreign_resident_card_registration_rejected": {
+      "question": "দূতাবাস আমার সাবমিশন নাকচ করল—কী কারণে?"
+    },
+    "foreign_resident_card_registration_required_documents": {
+      "question": "প্রবাসী কার্ড করতে কি কি লাগবে?"
+    },
+    "foreign_resident_multiple_registration_new": {
+      "question": "দেশে ভোটার, বিদেশে কি আবার ভোটার আইডি তোলা লাগে?"
+    },
+    "foreign_resident_nid_adjudication_pending": {
+      "question": "আমার এনআইডি আবেদন দূতাবাসে পেন্ডিং, এটা নিয়ে কি করা যাবে?"
+    },
+    "foreign_resident_passport_expaired_card_registration_process": {
+      "question": "বৈধ পাসপোর্ট না থাকলে বিদেশে ভোটার হওয়া যায় কি?"
+    },
+    "forgot_password_flow": {
+      "question": "ডাক ভোট বিডির পাসওয়ার্ড ভুললে সমাধানটা কী?"
+    },
+    "form_number_not_working": {
+      "question": "আবেদনপত্রের নম্বর Valid না দেখালে কী করব?"
+    },
+    "fraction": {
+      "question": "কি কি?"
+    },
+    "goodbye": {
+      "question": "বাই"
+    },
+    "greetings": {
+      "question": "hi"
+    },
+    "help_center_access": {
+      "question": "অ্যাপের হেল্প আইকনটা ঠিক কোথায়?"
+    },
+    "help_center_contents": {
+      "question": "অ্যাপের হেল্প সেকশনটা কী কী কভার করে?"
+    },
+    "help_center_definition": {
+      "question": "Postal Vote BD-তে ইউজার গাইড কোথায়?"
+    },
+    "help_contact_location": {
+      "question": "Postal Vote BD তে FAQ/হেল্প দেখার অপশনটা কোথায়?"
+    },
+    "help_service_key_points": {
+      "question": "এই অ্যাপের বেনিফিট লিস্টটা কী?"
+    },
+    "home_screen_usage": {
+      "question": "পোস্টাল ভোট বিডি হোমপেজ লোড হলে কী সুবিধা পাব?"
+    },
+    "how_many_wife_name_can_be_added_in_nid_card": {
+      "question": "কার্ডে চারজন স্ত্রীর নাম লেখা যায়?"
+    },
+    "how_to_apply_for_correction_in_online_portal": {
+      "question": "এনআইডি সংশোধন অনলাইনে কিভাবে করব?"
+    },
+    "how_to_complain_not_getting_help_from_election_office": {
+      "question": "থানা পর্যায়ে নালিশ করলে কার কাছে যাবে?"
+    },
+    "husband_name_previous_card": {
+      "question": "এনআইডিতে স্বামীর নাম কার্ড থেকে বাদ—কেন?"
+    },
+    "husband_talak_name_remove": {
+      "question": "বিয়ে ভেঙে গেলে NID-তে স্বামীর নাম কাটার নিয়ম কী?"
+    },
+    "incorrect_info_restart": {
+      "question": "Postal Vote BD ফর্ম ভুল ফিলআপ করলে কী করব?"
+    },
+    "incremental_test_tag": {
+      "question": "এটি একটি পরীক্ষামূলক প্রশ্ন ১"
+    },
+    "information_correct_but_account_locked": {
+      "question": "তথ্য মিলছে; লক কেন দেখাচ্ছে?"
+    },
+    "instant_card_correction_fee": {
+      "question": "এনআইডি সংশোধনের ফাস্ট সার্ভিস কি পেইড?"
+    },
+    "instruction_following_tips": {
+      "question": "অ্যাপের ধাপগুলো ঠিকঠাক করতে কোন কোন সতর্কতা জরুরি?"
+    },
+    "liveness_check_avoid": {
+      "question": "লাইভনেস ভিডিওতে কি টুপি পরা চলবে?"
+    },
+    "liveness_check_purpose": {
+      "question": "পোস্টাল ভোটিং-এ লাইভনেস চেক ছাড়া কেন হয় না?"
+    },
+    "liveness_check_steps": {
+      "question": "পোস্টাল ভোট বাংলাদেশে লাইভনেস টাস্কগুলো কী কী?"
+    },
+    "location_service_required_reason": {
+      "question": "লোকেশন ডিটেইলস দেওয়ার যুক্তি কী এখানে?"
+    },
+    "login_after_logout": {
+      "question": "লগআউট পরবর্তী লগইন কি অনুমোদিত?"
+    },
+    "login_after_registration": {
+      "question": "নিবন্ধনের পর সাইন ইন কীভাবে করা যায়?"
+    },
+    "login_credentials_required": {
+      "question": "পোস্টাল ভোট BD লগইন শংসাপত্র কী কী?"
+    },
+    "login_page_not_opening": {
+      "question": "লগইন পাতা কাজ না করলে কী করবেন?"
+    },
+    "login_safety_precautions": {
+      "question": "পোস্টাল ভোট বিডিতে লগইন সেফ রাখতে কী করব?"
+    },
+    "login_using_old_id_password": {
+      "question": "আগে বানানো লগইন কি আজও কাজ করছে?"
+    },
+    "logout_available": {
+      "question": "PVBD-তে কি সহজে লগ আউট করা যায়?"
+    },
+    "logout_steps": {
+      "question": "এই অ্যাপ থেকে অ্যাকাউন্ট সাইনআউট করার নিয়ম কী?"
+    },
+    "ministry_provide_dual_citizenship_certificate": {
+      "question": "দ্বৈত নাগরিকত্বের সনদ কারা দেয়?"
+    },
+    "mobile_number_entry": {
+      "question": "বিদেশি নম্বর নেবে তো?"
+    },
+    "multiple_marks_invalid_vote": {
+      "question": "ডাকযোগে ব্যালটে ডাবল মার্কিং করলে ফল কী?"
+    },
+    "name_correction_in_nid_card": {
+      "question": "নিজের নাম সংশোধনের জন্য ইসি কী কী কাগজ চায়?"
+    },
+    "necessary_documents_to_modify_voter_area": {
+      "question": "ভোটার এলাকা বদলের কাগজ কী কী লাগবে?"
+    },
+    "new_card_got_old_card_found_what_to_do": {
+      "question": "নতুন কার্ড পেয়ে পুরাতন কার্ডটি পেলে কী করব?"
+    },
+    "new_nid_card_age": {
+      "question": "ভোটার হতে আইনি বয়স কত বছর?"
+    },
+    "new_voter_application_cancelled": {
+      "question": "আবেদন ক্যানসেল হলে কাকে রিপোর্ট করব?"
+    },
+    "new_voter_application_not_submitted_to_upazila_or_thana_office": {
+      "question": "আবেদনটা উপজেলা অফিসে রিজেক্ট—কোথায় অভিযোগ করব?"
+    },
+    "new_voter_apply_online_what_documents_needed": {
+      "question": "অনলাইন ভোটার আবেদন-পরবর্তী কাগজপত্র কী কী?"
+    },
+    "new_voter_but_card_rejected": {
+      "question": "নবভোটার; পরিচয়পত্র কেন খারিজ হলো?"
+    },
+    "new_voter_can_not_download_card_with_form_number": {
+      "question": "নতুন ভোটার, কার্ড নামাতে পারছি না—এখন কী করি?"
+    },
+    "new_voter_card_getting_time": {
+      "question": "কার্ড পেতে কত সময় লাগবে?"
+    },
+    "new_voter_card_not_taken_has_form_no_can_not_register_online": {
+      "question": "আগে ভোটার ছিলাম; ফর্ম নম্বর কাজ করছে না অনলাইনে—এর কারণ কী?"
+    },
+    "new_voter_fees": {
+      "question": "নতুন ভোটার হওয়ার ফি কত?"
+    },
+    "new_voter_got_normal_card_when_get_smart_card": {
+      "question": "নতুন ভোটার—ডিজিটাল কার্ড কবে হাতে পাবো?"
+    },
+    "new_voter_how_to_get_card": {
+      "question": "নতুন ভোটার, এনআইডি কপি কেমনে পাবো?"
+    },
+    "new_voter_identifier_who": {
+      "question": "নব ভোটারের আবেদনে শনাক্তকারী কে হবে?"
+    },
+    "new_voter_no_messages_from_upzila_or_thana": {
+      "question": "থানার এসএমএস না পাওয়ায় আমি কী করবো?"
+    },
+    "new_voter_online_what_documents_to_submit": {
+      "question": "ভোটার হওয়ার জন্য কোন কোন দলিল লাগে?"
+    },
+    "new_voter_pre_condition": {
+      "question": "ভোটার হওয়ার পূর্ব শর্ত কি কি?"
+    },
+    "new_voter_registered_where_To_submit_the_downloaded_form": {
+      "question": "ফর্ম জমা কোথায় করবো—কার কাছে?"
+    },
+    "new_voter_smart_card_how_to_get": {
+      "question": "নতুন ভোটার হয়েছি, স্মার্ট কার্ড পাবো কিভাবে?"
+    },
+    "nid_address_update_01": {
+      "question": "কত ঘনঘন ভোটার স্থানান্তর আবেদন করা যায়?"
+    },
+    "nid_address_update_02": {
+      "question": "আমার NID-এ ভুল বাবার নাম থাকার কারণে জৈবিক পিতার ঠিকানায় স্থায়ী নিবাস কীভাবে করব?"
+    },
+    "nid_address_update_03": {
+      "question": "ঠিকানা ট্রান্সফার শেষে প্রোফাইলে থানা/ইউনিয়ন আপডেট না হলে কী করণীয়?"
+    },
+    "nid_address_update_04": {
+      "question": "ভোটার ট্রান্সফার যশোরে হয়েছে, স্থায়ী বাসস্থানের দলিলাদি নাই। করবো কী?"
+    },
+    "nid_address_update_05": {
+      "question": "বিধবা থেকে দ্বিতীয় বিয়ের পর স্বামীর ঠিকানায় ভোটার হালনাগাদে কী কাগজপত্র চায়?"
+    },
+    "nid_address_update_06": {
+      "question": "বর্তমান ঠিকানার হাউস নং নেই—ফর্মে কী দেবো?"
+    },
+    "nid_address_update_07": {
+      "question": "ঠিকানা গড়বড় থাকায় ভোটার এরিয়া ভুল আসছে—সমাধান কী?"
+    },
+    "nid_address_update_08": {
+      "question": "এনআইডি সার্ভারে স্থায়ী ঠিকানা আপডেট হতে কত সময় লাগে?"
+    },
+    "nid_address_update_09": {
+      "question": "পিতামাতা না থাকলে এনআইডির ঠিকানা কোনটা ধরা হবে?"
+    },
+    "nid_address_update_10": {
+      "question": "প্রবাস জীবনে বর্তমান ঠিকানার ঘরে কী লিখতে হবে?"
+    },
+    "nid_address_update_11": {
+      "question": "পারমানেন্ট ঠিকানায় ডাকঘরের নাম ভুল এসেছে—পোস্টকোড ঠিক—কি করনীয়?"
+    },
+    "nid_address_update_12": {
+      "question": "ঠিকানা বদলানোর পর ইসির ভোটার এলাকাটি কী হয়?"
+    },
+    "nid_address_update_13": {
+      "question": "স্থায়ী ঠিকানা আপডেটের চেষ্টা ব্যর্থ হলে করণীয় কী?"
+    },
+    "nid_adjudication_pending": {
+      "question": "এনআইডি আবেদন পেন্ডিং—কাকে জানাতে হবে?"
+    },
+    "nid_afis_01": {
+      "question": "আমার আঙুলের ছাপই নেই, এখন কী করব?"
+    },
+    "nid_afis_02": {
+      "question": "হাত নেই। নতুন ভোটার হত চাই। করনীয় কি?"
+    },
+    "nid_afis_03": {
+      "question": "চোখ নাই—ভোটার হতে অফিসিয়াল ধাপগুলো কী কী?"
+    },
+    "nid_afis_04": {
+      "question": "বায়োমেট্রিক ভেরিফাইড না হলে সিম কিভাবে পাব?"
+    },
+    "nid_appeal_disposal_time_01": {
+      "question": "NID আপিল কবে সমাপ্ত হয়—সর্বোচ্চ কতদিনে?"
+    },
+    "nid_application_rejection_notice_time_01": {
+      "question": "নামঞ্জুরের পর কতদিনে অফিস থেকে জানাবে?"
+    },
+    "nid_application_verification_time_01": {
+      "question": "NID আবেদন যাচাই-পরবর্তী অনুমোদন বা অগ্রাহ্য—এটা কত দিনে ফাইনাল হয়?"
+    },
+    "nid_biometric_update_not_working_01": {
+      "question": "আঙুলের ছাপ update complete, তবু কাজ করছে না—কীভাবে এগোব?"
+    },
+    "nid_biometric_update_status_01": {
+      "question": "আঙ্গুলের ছাপের আপডেট কি এখন লাইভ?"
+    },
+    "nid_biometric_update_status_02": {
+      "question": "আঙুলের ছাপ ভেরিফাইড হয়েছে নাকি?"
+    },
+    "nid_biometric_update_status_03": {
+      "question": "Add pending অবস্থাটা কি শেষ হয়েছে?"
+    },
+    "nid_bribery_complaint_01": {
+      "question": "এনআইডি রি-ইস্যুর জন্য ‘চা-পানির’ টাকা চাইলে কী করা উচিত?"
+    },
+    "nid_card_validity_period_01": {
+      "question": "ইস্যু ডেট থেকে এনআইডির মেয়াদকাল কত?"
+    },
+    "nid_correction_categories_01": {
+      "question": "NID correction আবেদনের শ্রেণিগুলো কী কী?"
+    },
+    "nid_correction_category_approver_01": {
+      "question": "ক ক্যাটাগরির আবেদন কে ডিল করেন?"
+    },
+    "nid_correction_category_approver_02": {
+      "question": "K-1 ধরনের আবেদনপত্রের আদেশ দেন কে?"
+    },
+    "nid_correction_category_approver_03": {
+      "question": "‘খ’ টাইপের আবেদন কে অনুমোদন করেন?"
+    },
+    "nid_correction_category_approver_04": {
+      "question": "‘খ-১’ অ্যাপ্লিকেশন ডিসপোজ করেন কে?"
+    },
+    "nid_correction_category_approver_05": {
+      "question": "‘গ’ শ্রেণীর আবেদন কে অনুমোদন করেন?"
+    },
+    "nid_correction_category_approver_06": {
+      "question": "গ-১ টাইপের আবেদন ফাইনাল করেন কে?"
+    },
+    "nid_correction_category_approver_07": {
+      "question": "‘ঘ’ শ্রেণির আবেদন কে resolve করেন?"
+    },
+    "nid_correction_online_01": {
+      "question": "NID-র ধর্ম এডিট করতে কী কী দিতে হবে?"
+    },
+    "nid_correction_online_02": {
+      "question": "লিঙ্গ ভুল প্রিন্ট NID—সংশোধনে করণীয় কী?"
+    },
+    "nid_correction_online_03": {
+      "question": "১১৫ টাকা টপ-আপ করতে কী ধাপে যেতে হবে?"
+    },
+    "nid_correction_online_04": {
+      "question": "NID-এ বাবা-মার মৃত্যু সাল বসাতে কী সাবমিশন প্রয়োজন?"
+    },
+    "nid_correction_online_05": {
+      "question": "জন্মবর্ষ ৫+ বছর মেলাতে গিয়ে কোন কোন নথি চাওয়া হয়?"
+    },
+    "nid_correction_online_06": {
+      "question": "আবেদন আপডেট কি ফোনে জানা যায়?"
+    },
+    "nid_correction_online_07": {
+      "question": "ভোটার আইডি আপডেটে সরকারি চাকুরে থেকে গৃহবধূ—কী লাগবে?"
+    },
+    "nid_correction_online_08": {
+      "question": "ভুল পেশা মুছে সঠিক পেশা দিতে চাই—উপায়?"
+    },
+    "nid_data_supply_fee_01": {
+      "question": "NID ডেটা ইস্যুর আবেদনের মোট ফি কত?"
+    },
+    "nid_digit_format_missmatch_in_passport": {
+      "question": "১০ সংখ্যার পরিচয় নম্বর পাসপোর্টে কেন চলেনা?"
+    },
+    "nid_dual_citizenship_01": {
+      "question": "দুই দেশের নাগরিক হলে NID ফর্ম কি আলাদা লাগে?"
+    },
+    "nid_dual_citizenship_02": {
+      "question": "দূতাবাসে প্রবাসীদের এনআইডি করানো যাবে তো?"
+    },
+    "nid_dual_citizenship_03": {
+      "question": "প্রবাসে জন্ম, বাংলাদেশে ভোটার হওয়া—ধাপসমূহ কী?"
+    },
+    "nid_fee_01": {
+      "question": "মাইগ্রেশন করতে কত টাকা লাগে?"
+    },
+    "nid_fee_02": {
+      "question": "এনআইডি ছবির আপডেট ফি কতটা?"
+    },
+    "nid_fee_03": {
+      "question": "বায়ো আপডেট কি একদম ফ্রি?"
+    },
+    "nid_fee_04": {
+      "question": "ভুল NID-এ জমাকৃত অর্থ কি ফেরতযোগ্য?"
+    },
+    "nid_fee_05": {
+      "question": "সার্ভার কপি করার ফিস কতো?"
+    },
+    "nid_fee_06": {
+      "question": "নতুন এনআইডি করা কি ফি ছাড়া?"
+    },
+    "nid_fee_07": {
+      "question": "Match Found ফিক্সিং ফি কি আছে?"
+    },
+    "nid_fee_08": {
+      "question": "ইসি’র ওয়েবে কি সেবা-মাশুলের তালিকা আছে?"
+    },
+    "nid_fee_09": {
+      "question": "স্মার্ট কার্ড হারানোর পর পুনঃইস্যু কপি কেমন হয়?"
+    },
+    "nid_fee_payment_channels_01": {
+      "question": "NID fee কিসের কিসের মোবাইল মানি দিয়ে দেওয়া যায়?"
+    },
+    "nid_fee_usage_status_01": {
+      "question": "NID ফি কি গৃহীত হয়ে ব্যবহার হয়েছে?"
+    },
+    "nid_fee_wrong_nid_refund_01": {
+      "question": "ভুল এনআইডি বসিয়ে দেওয়া ফি কি রিটার্নেবল?"
+    },
+    "nid_fingerprint_mismatch_sim_issue_01": {
+      "question": "সিম রিবায়োমেট্রিকে আঙুলের ছাপ যাচাই হয়নি, এখন কী করনীয়?"
+    },
+    "nid_information_misentry_correction_procedure": {
+      "question": "NID ডেটা করেকশন—কোনটা প্রথম ধাপ?"
+    },
+    "nid_match_found_verification_failed_how_to_solve": {
+      "question": "NID MATCH FOUND—আমি কোথায় অভিযোগ জানাবো?"
+    },
+    "nid_misc_01": {
+      "question": "ভোট দিতে কি চিপ কার্ড দেখানো লাগে?"
+    },
+    "nid_misc_02": {
+      "question": "অফলাইন আবেদন কোথায় নেবে?"
+    },
+    "nid_misc_03": {
+      "question": "NID no. কি আপডেট করা যায়?"
+    },
+    "nid_misc_04": {
+      "question": "এনআইডি আপডেটে মৃত অবস্থা কীভাবে সংশোধনযোগ্য?"
+    },
+    "nid_misc_05": {
+      "question": "মৃত লোকের ভোটার তথ্য জানার নিয়মটা কী?"
+    },
+    "nid_misc_06": {
+      "question": "NID নম্বর কি রদ করা যাবে?"
+    },
+    "nid_misc_07": {
+      "question": "পিতৃ-মাতৃ পরিচয়হীন ব্যক্তিও কি ভোটার হতে পারে?"
+    },
+    "nid_missing_finger_tax_issue_01": {
+      "question": "আঙুল পুড়ে ছাপ উঠে গেছে, কর কীভাবে দেব?"
+    },
+    "nid_missing_fingerprint_sim_issue_01": {
+      "question": "আঙুলের ছাপ গায়েব; নতুন সিম কিভাবে নিব?"
+    },
+    "nid_new_registration_01": {
+      "question": "স্বামীর ঠিকানায় ভোটার হতে কী কী কাগজ দরকার?"
+    },
+    "nid_new_registration_02": {
+      "question": "অভিভাবক নেই/অজানা—প্রথমবার ভোটার হতে প্রয়োজনীয় নথিপত্র কী?"
+    },
+    "nid_new_registration_03": {
+      "question": "ফর্ম নম্বর নেই; কেবল DOB দিয়ে কি কাজ হবে?"
+    },
+    "nid_new_registration_04": {
+      "question": "Match Found হওয়ার পর পরবর্তী ধাপ কী এবং কোথায় যেতে হবে?"
+    },
+    "nid_new_registration_05": {
+      "question": "নতুন ভোটার নিবন্ধনের ভুল অনুরোধ withdraw করার কর্তৃপক্ষ কে?"
+    },
+    "nid_new_registration_06": {
+      "question": "NID পোর্টাল কি ভোটার নং দেখায়?"
+    },
+    "nid_new_registration_07": {
+      "question": "খসড়া আবেদন বাতিল করার নিয়মটা কী?"
+    },
+    "nid_opportunity_for_foreign_spouse": {
+      "question": "বিবাহিত বিদেশিদের NID নেওয়া যায় কি?"
+    },
+    "nid_photo_guidelines": {
+      "question": "নিবন্ধনের সময় NID কার্ড ফটো তোলার বেস্ট প্র্যাকটিস কী?"
+    },
+    "nid_postal_vote_abroad_01": {
+      "question": "আমি প্রবাসী, বাংলাদেশে জাতীয় ভোট কীভাবে দেবো?"
+    },
+    "nid_probashi_address_requirement_01": {
+      "question": "বিদেশি ঠিকানা না দিলে কি প্রবাসী ভোটার নিবন্ধন হবে?"
+    },
+    "nid_probashi_application_rejected_01": {
+      "question": "প্রবাসী হিসেবে আবেদন বাতিল হলে পরবর্তী স্টেপ কী?"
+    },
+    "nid_probashi_application_rejected_02": {
+      "question": "দ্বৈত ডেটার কারণে আবেদন বাতিল—আগের NID নম্বর জানতে কি করতে হয়?"
+    },
+    "nid_probashi_approval_pending_01": {
+      "question": "প্রবাসী অনলাইন আবেদন পেন্ডিং হলে কে সরেজমিন যাচাই করায়?"
+    },
+    "nid_probashi_approval_pending_02": {
+      "question": "আমি প্রবাসে; অনুমোদন পেন্ডিং থাকলে কার কাছে যোগাযোগ করব?"
+    },
+    "nid_probashi_biometric_status_01": {
+      "question": "এম্বাসি বলেছে আপলোড হয়েছে; সাইটে Pending—কীভাবে এগোব?"
+    },
+    "nid_probashi_biometric_status_02": {
+      "question": "আপলোডিং দেখাচ্ছে—কোথায় রেফার করব?"
+    },
+    "nid_probashi_biometric_status_03": {
+      "question": "বিদেশে নেওয়া বায়োমেট্রিকের ফলোআপ কার সাথে করবো?"
+    },
+    "nid_probashi_biometric_status_04": {
+      "question": "হেড অফিস কি প্রবাসীদের IR ইস্যু করে?"
+    },
+    "nid_probashi_biometric_status_05": {
+      "question": "প্রবাসী ভোটার আবেদন তদন্ত সম্পন্ন; আপলোড কাজ করছে না। দেশে আছি—এখন কি করব?"
+    },
+    "nid_probashi_correction_abroad_01": {
+      "question": "দেশে না থাকলে NID তথ্য সংশোধনের উপায় কী?"
+    },
+    "nid_probashi_eligibility_01": {
+      "question": "বিয়ের সূত্রে বিদেশির এনআইডি আবেদন করা সম্ভব কিনা?"
+    },
+    "nid_probashi_registration_01": {
+      "question": "প্রবাসী NID আবেদন কি বিদেশি নম্বর ছাড়া করা যাবে?"
+    },
+    "nid_probashi_registration_02": {
+      "question": "এনআইডি আবেদন অনলাইনে ভুলভাবে জমা পড়েছে—করনীয় কী?"
+    },
+    "nid_probashi_registration_03": {
+      "question": "সঠিক ডাকঘর খুঁজে না পেয়ে কোনটা রাখব?"
+    },
+    "nid_probashi_registration_04": {
+      "question": "এনআইডি করার উপযুক্ত বয়স কত?"
+    },
+    "nid_probashi_registration_05": {
+      "question": "নতুন NID ফর্ম পূরণকালে কোনো নথি আপলোড করতে হবে কি না?"
+    },
+    "nid_probashi_registration_06": {
+      "question": "বায়োমেট্রিক সময় নেওয়ার লিংক কোথায়?"
+    },
+    "nid_probashi_registration_07": {
+      "question": "আমি ইউরোপে; এনআইডির বায়োমেট্রিক কোথায় দেবো?"
+    },
+    "nid_probashi_service_countries_01": {
+      "question": "বিদেশে NID সেবা আছে—কোন কোন দেশে?"
+    },
+    "nid_probashi_smart_card_01": {
+      "question": "স্মার্ট কার্ড পাওয়ার সময়টা কি অনির্দিষ্ট?"
+    },
+    "nid_probashi_smart_card_02": {
+      "question": "বিদেশে এনরোল করা NID—দেশে এসে কি কার্ড পাওয়া সম্ভব?"
+    },
+    "nid_probashi_smart_card_03": {
+      "question": "সময় পেরিয়ে স্মার্ট এনআইডি তোলা যাবে কোন জায়গা থেকে?"
+    },
+    "nid_probashi_smart_card_04": {
+      "question": "আমি কি বিদেশে বসে স্মার্ট NID কার্ড পাব?"
+    },
+    "nid_probashi_smart_card_05": {
+      "question": "স্মার্ট আইডি কতদিন টিকে?"
+    },
+    "nid_probashi_smart_card_06": {
+      "question": "কার্ড ভিজে বিকৃত হয়েছে, করণীয় বলবেন?"
+    },
+    "nid_probashi_smart_card_07": {
+      "question": "স্মার্ট এনআইডি নাই—এটা কি কেউ কাজে লাগাইতে পারবে?"
+    },
+    "nid_probashi_smart_card_08": {
+      "question": "হাইকমিশনে থাকা NID কি আমার অভিভাবক সংগ্রহ করতে পারে?"
+    },
+    "nid_probashi_smart_card_09": {
+      "question": "প্রবাসে ভোটার হলে স্মার্ট এনআইডি সংগ্রহস্থল কোনটা?"
+    },
+    "nid_probashi_smart_card_10": {
+      "question": "চিপে ফাটল ধরলে কি ডাটাগুলো বেঁচে থাকে?"
+    },
+    "nid_probashi_voter_list_01": {
+      "question": "প্রবাসী হলে কি ভোটার লিস্টে নাম থাকবে?"
+    },
+    "nid_registration_age": {
+      "question": "প্রথমবার এনআইডি করার বয়সসীমা কী?"
+    },
+    "nid_reissue_01": {
+      "question": "পুনঃইস্যু আবেদন অনলাইনে কোথায় শুরু করব?"
+    },
+    "nid_reissue_02": {
+      "question": "রি- ইস্যু আবেদন ফি কিভাবে দিব?"
+    },
+    "nid_reissue_03": {
+      "question": "রিইস্যু সাধারণ ফি টা কতো?"
+    },
+    "nid_reissue_04": {
+      "question": "জেনারেল রি-ইস্যুর টাইমলাইন কমানোর কোনো উপায় আছে?"
+    },
+    "nid_reissue_05": {
+      "question": "রি-ইস্যু এপ্রুভড—কার্ড প্রাপ্তির উপায় কী?"
+    },
+    "nid_reissue_06": {
+      "question": "রি-ইস্যু কি অনলাইনে আবেদনযোগ্য?"
+    },
+    "nid_reissue_07": {
+      "question": "NID নম্বর ছাড়া রি-ইস্যু প্রসেস শুরু করার উপায় কী?"
+    },
+    "nid_reissue_08": {
+      "question": "একই স্লটে কি সংশোধন ও রি-ইস্যু নেওয়া যাবে?"
+    },
+    "nid_reissue_09": {
+      "question": "রি-ইস্যুর আওতায় কারা পড়ে?"
+    },
+    "nid_reissue_approvers_01": {
+      "question": "রিইস্যু আবেদন কারা সাইন-অফ করেন?"
+    },
+    "nid_religion_change_documents_01": {
+      "question": "ধর্ম পরিবর্তনের নথিপত্র কী কী লাগতে পারে?"
+    },
+    "nid_required_for_postal_vote": {
+      "question": "NID ছাড়া postal vote করা যাবে তো?"
+    },
+    "nid_required_for_registration": {
+      "question": "পাসপোর্ট থাকলে কি ডাকযোগে ভোটের ই-আবেদন সম্ভব?"
+    },
+    "nid_reregistration_fee_01": {
+      "question": "এক্সপায়ার্ড NID পুনঃনিবন্ধনের ফি রেট কত টাকা?"
+    },
+    "nid_reregistration_timing_01": {
+      "question": "এনআইডি নবীকরণের আবেদন মেয়াদ ফুরোনোর কত আগে করা উচিত?"
+    },
+    "nid_smart_card_print_status_01": {
+      "question": "স্মার্ট NID কার্ডটা কি ছাপা শেষ?"
+    },
+    "nid_verification_definition": {
+      "question": "এই অ্যাপে NID যাচাইকরণ কাকে বলে?"
+    },
+    "nid_verification_failed": {
+      "question": "ডাক ভোট অ্যাপে NID যাচাইকরণ হয় না—কী করণীয়?"
+    },
+    "nid_vote_center_change_01": {
+      "question": "একই পৌরসভার ভিন্ন কেন্দ্রে ভোট দেওয়া যাবে কি?"
+    },
+    "nid_vote_without_card_01": {
+      "question": "এনআইডি ছাড়া কীভাবে ভোট দেব?"
+    },
+    "nid_voter_area_transfer_01": {
+      "question": "ভোটার এলাকা পরিবর্তনের খরচ কত?"
+    },
+    "nid_voter_area_transfer_02": {
+      "question": "ভোটার এলাকা বদলের কাজ কোন থানার আওতায় করা উচিত?"
+    },
+    "nid_voter_area_transfer_03": {
+      "question": "ভোটার এলাকা বদলের ফর্ম নংটি কত?"
+    },
+    "nid_voter_area_transfer_04": {
+      "question": "থানা অফিসে না গিয়ে ফর্ম-১৩ অনলাইনে পাওয়া যাবে কি?"
+    },
+    "nid_voter_area_transfer_05": {
+      "question": "স্থানান্তর ও নাম ঠিক করার কাজ কি একত্রে করা হয়?"
+    },
+    "nid_voter_area_transfer_06": {
+      "question": "এলাকা বদলে ভোটার হলে স্থায়ী ঠিকানা কি নড়চড় হয়?"
+    },
+    "nid_voter_area_transfer_07": {
+      "question": "স্মার্ট এনআইডি দ্বিতীয়বার তোলা যাবে কি?"
+    },
+    "nid_wallet_download": {
+      "question": "এনআইডি Wallet কোথায় পাবো?"
+    },
+    "nid_wallet_download_alternative": {
+      "question": "ওয়ালেট ডাউনলোড না হলে কি সমাধান আছে?"
+    },
+    "nid_wallet_download_iphone": {
+      "question": "আইফোনে এনআইডি ওয়ালেট এপ কিভাবে পাবো?"
+    },
+    "no_android_phone": {
+      "question": "iPhone দিয়ে NID Wallet কিভাবে নিব?"
+    },
+    "no_download_option_after_correction": {
+      "question": "এনআইডি rectify, ডাউনলোড না হলে কী করব?"
+    },
+    "no_face_verification": {
+      "question": "ফেস ভেরিফাই ধাপে নেক্সট হয় না, কেন?"
+    },
+    "no_husband_name_in_smart_card": {
+      "question": "e-NID-এ স্বামীর নাম কেন শো করে না?"
+    },
+    "no_otp_in_registration": {
+      "question": "ওটিপি আসতে কি পরিমান টাইম লাগে?"
+    },
+    "no_own_house_in_voter_area": {
+      "question": "ভাড়া থাকলে কি শুধুই চুক্তিপত্র যথেষ্ট?"
+    },
+    "no_upzila_in_online_registration": {
+      "question": "ঠিকানায় থানা নাই—পোর্টাল রেজিস্ট্রেশন করব কীভাবে?"
+    },
+    "no_upzila_in_permananet_address": {
+      "question": "স্থায়ী ঠিকানায় থানা না থাকলে কি করণীয়?"
+    },
+    "not_getting_smart_card_though_newer_voter_getting": {
+      "question": "আমার কার্ড কেন আটকানো, কিভাবে জানব?"
+    },
+    "notification_menu_contents": {
+      "question": "নোটিফিকেশন লিস্টে পোস্টাল ভোট BD কী জানায়?"
+    },
+    "notification_screen_info": {
+      "question": "ওই নোটিফিকেশন পেজটা কী ধরনের তথ্য দেয়?"
+    },
+    "nrb_application_status": {
+      "question": "বিদেশে আছি—ভোটার আইডি কবে ইস্যু হবে?"
+    },
+    "old_birth_certificate": {
+      "question": "অনলাইন ছাড়াই কি জন্ম সনদ সংশোধন করা যাবে?"
+    },
+    "one_device_one_voter": {
+      "question": "ডিভাইসপ্রতি পোস্টাল ভোটারের কোটাটা কত?"
+    },
+    "one_mobile_number_how_many_time_registration": {
+      "question": "এক নম্বরে কতবার এনরোল করা যাবে?"
+    },
+    "one_zero_five_upzila_office_contact": {
+      "question": "একশত পাঁচে ফোনে বলেছে উপজেলায় হাসিল করতে হবে, আমি অন্যত্র—কি করবো?"
+    },
+    "online_application_pending": {
+      "question": "এনআইডি রিইস্যুর সময়সীমা কতদিন?"
+    },
+    "online_apply": {
+      "question": "কি ধরনের আবেদন করা সম্ভব?"
+    },
+    "online_card_correction": {
+      "question": "অনলাইন এ কার্ড সংশোধন করে কিভাবে?"
+    },
+    "online_card_correction_application_done_now_what": {
+      "question": "NID e-service এ correction করেছি; এরপর কী?"
+    },
+    "online_new_voter_registration": {
+      "question": "এনআইডি অনলাইন আবেদন করার পদ্ধতি কী?"
+    },
+    "online_no_apply": {
+      "question": "কি ধরনের আবেদন করা যাবে না?"
+    },
+    "online_portal_registration": {
+      "question": "অনলাইন পোর্টালে রেজিষ্ট্রেশন করবো কিভাবে?"
+    },
+    "online_previously_registered": {
+      "question": "কার্ড এর অনলাইন সাইটে লগইন করে কিভাবে?"
+    },
+    "otp_delivery_time": {
+      "question": "পোস্টাল ভোট BD-তে ওটিপি ডেলিভারি টাইম কত?"
+    },
+    "otp_entry_screen": {
+      "question": "অ্যাপে OTP কোথায় দিলেই পরের পেজ আসে?"
+    },
+    "otp_length": {
+      "question": "ইসি পোস্টাল ভোটের OTP অংক কতগুলো?"
+    },
+    "otp_not_received": {
+      "question": "পোস্টাল ভোটিং অ্যাপে OTP মিস হলে কী করণীয়?"
+    },
+    "otp_send_button": {
+      "question": "Postal Vote BD তে OTP প্রেরণের অপশন কোনটি?"
+    },
+    "parent_no_card_failed_to_be_voter": {
+      "question": "অভিভাবকেরা এনআইডি করেননি—আমার করণীয় কী?"
+    },
+    "parent_spouse_name_correct_or_add_document_new": {
+      "question": "আমার স্ত্রীর এনআইডি কিভাবে চেঞ্জ করব?"
+    },
+    "parents_name_correction_new": {
+      "question": "পিতার নামের বানান ভুল, কার কাছে যাবো?"
+    },
+    "parents_or_spouse_death_related_documents_to_declare_death": {
+      "question": "স্বামীর নামের আগে ‘মৃত’ বসানোর ফি কত?"
+    },
+    "passport_info_required": {
+      "question": "পোস্টাল ভোট বিডি রেজিস্টারে পাসপোর্টের কী কী ডাটা চাই?"
+    },
+    "passport_number_correct_or_add_document_new": {
+      "question": "পাসপোর্ট নম্বর পরিবর্তনের সময় কী কপি চাই?"
+    },
+    "passport_number_optional": {
+      "question": "পাসপোর্ট নম্বর আবশ্যক নয় তো?"
+    },
+    "password_change_frequency": {
+      "question": "পোস্টাল ভোট বিডি সেবায় পাসওয়ার্ড বদল কি সীমাহীন?"
+    },
+    "password_change_process": {
+      "question": "পোস্টাল ভোট অ্যাপে পাসওয়ার্ড আপডেটের ধাপগুলো কী?"
+    },
+    "password_character_requirements": {
+      "question": "PVBD-তে পাসওয়ার্ডের বাধ্যতামূলক কনটেন্ট কী কী?"
+    },
+    "password_min_length": {
+      "question": "Postal Vote BD সাইনআপে পাসকোডের সর্বনিম্ন ক্যারেক্টার কত?"
+    },
+    "password_requirements": {
+      "question": "BD পোস্টাল ভোটে পাসওয়ার্ড কীভাবে কম্পোজ করব?"
+    },
+    "password_reset_required_info": {
+      "question": "ফরগট পাসওয়ার্ড (Postal Vote BD) করতে কী লাগবে?"
+    },
+    "password_reset_time": {
+      "question": "পাস রিসেট হতে Postal Vote BD-তে কমবেশি কতক্ষণ লাগে?"
+    },
+    "password_sharing_warning": {
+      "question": "পাসওয়ার্ড কি কখনো ফোন কলে শেয়ার করা যায়?"
+    },
+    "password_submit_success_page": {
+      "question": "পাসওয়ার্ড সেটআপ done হলে কী নোট দেখাবে?"
+    },
+    "permanent_address_change_fees": {
+      "question": "ঠিকানা বদলের জন্য ফি কত?"
+    },
+    "permanent_address_change_process_duration": {
+      "question": "স্থায়ী ঠিকানা বদলাতে সময়সীমা কতটা?"
+    },
+    "permanent_address_new": {
+      "question": "NID-এ স্থায়ী ঠিকানা আপডেটের কাগজপত্র কী কী?"
+    },
+    "permanent_address_update_procedure": {
+      "question": "স্থায়ী ঠিকানা আপডেট কি অনলাইনে সম্ভব?"
+    },
+    "persent_address_correction_procedure": {
+      "question": "ঠিকানা সংশোধনের অনলাইন অপশন আছে কি?"
+    },
+    "photo_correction": {
+      "question": "এনআইডি ছবির ত্রুটি হলে করণীয় কী?"
+    },
+    "photo_done_years_ago_but_no_card": {
+      "question": "ভোটার আইডি না এলে অফিসে যেতে হবে কি?"
+    },
+    "photo_signature_change_application_not_approved": {
+      "question": "ছবি বদলের আবেদন করে নিশ্চুপ—হল কী?"
+    },
+    "photo_sms_but_not_in_upzila_other_when": {
+      "question": "আজ গাড়ি নেই—কাল গেলে কি হবে?"
+    },
+    "picture_done_but_lost_or_no_sms_slip": {
+      "question": "এসএমএস ছাড়াই এনআইডি পাওয়ার করণীয় কী?"
+    },
+    "policy_menu_contents": {
+      "question": "Postal Vote BD অ্যাপে Policy অংশে কী আছে?"
+    },
+    "post_ballot_vote_confirmation": {
+      "question": "পেপারে ভোট দিয়ে অ্যাপ খুললে প্রথম ধাপ কী?"
+    },
+    "post_login_capabilities": {
+      "question": "সাইন ইন শেষে কি ভোটিং সেকশনে যেতে পারব?"
+    },
+    "post_login_page_not_loading": {
+      "question": "লগইন শেষে হোমপেজ ওপেন না হলে কী করতে হবে?"
+    },
+    "post_qr_liveness_requirement": {
+      "question": "QR কোডের পর লাইভ ফেস চেক কেন আবশ্যক?"
+    },
+    "post_registration_password_reset": {
+      "question": "পোস্টাল ভোট BD-তে পাসওয়ার্ড রিকভারি করার শর্টকাট কী?"
+    },
+    "post_submission_verification": {
+      "question": "আমার তথ্য পাঠালে সিস্টেম ঠিক কী করে?"
+    },
+    "pre_use_privacy_policy_read": {
+      "question": "অ্যাপ লঞ্চের আগে কীটা কেয়ারফুলি রিড করতে বলে?"
+    },
+    "pre_voting_video_mandatory": {
+      "question": "ওই ভিডিও না দেখলে কি ভোটের অপশন আসে না?"
+    },
+    "preparation_before_app_use": {
+      "question": "Postal Vote BD ব্যবহারের পূর্বশর্তগুলো কী?"
+    },
+    "present_address_change_procedure": {
+      "question": "বর্তমান ঠিকানা সংশোধন করতে চাই, কি করণীয়?"
+    },
+    "present_address_change_process_duration": {
+      "question": "বর্তমান ঠিকানা সংশোধনে কতদিন লাগে?"
+    },
+    "present_and_permanent_address_generic_new": {
+      "question": "ঠিকানা সংশোধনের সময় কী কী কপি দিতে হবে?"
+    },
+    "previous_information_in_downloaded_card_after_correction": {
+      "question": "NID ই-কপিতে সংশোধন না দেখালে কী করবেন?"
+    },
+    "privacy_policy_menu_location": {
+      "question": "অ্যাপে Terms/Policies কোথায় লিস্টেড আছে?"
+    },
+    "problem_help_suggestion": {
+      "question": "অ্যাপটি হাং হলে হেল্পের জন্য কোথায় ট্যাপ করব?"
+    },
+    "process_requirements": {
+      "question": "পোস্টাল ভোট অ্যাপ ব্যবহার করতে কী কী শর্তপূরণ আবশ্যক?"
+    },
+    "profession_change": {
+      "question": "কার্ডে পেশা বদলানো যায়?"
+    },
+    "profile_menu_contents": {
+      "question": "PVBD অ্যাপের প্রোফাইল ট্যাবে কী কী দেখা যাবে?"
+    },
+    "public_wifi_login_risk": {
+      "question": "ওপেন হটস্পটে পোস্টাল ভোট বিডি-তে ঢোকা নিরাপদ নয় কি?"
+    },
+    "qr_code_clarification": {
+      "question": "কিউআর কোড দিয়ে কি করতে কি হবে?"
+    },
+    "qr_scan_button_activation": {
+      "question": "QR স্ক্যান অপশনটা কখন আনহাইড হয়?"
+    },
+    "qr_scan_instructions": {
+      "question": "অ্যাপে QR পড়তে গেলে কীভাবে স্টেডি থাকব?"
+    },
+    "qr_scan_mandatory": {
+      "question": "স্ক্যানিং এড়ালে কি ভোট বাতিল হবে?"
+    },
+    "receipt_lost_how_to_get_new_card": {
+      "question": "রিসিট ছাড়া এনআইডি তোলা সম্ভব কি?"
+    },
+    "registration_start_button": {
+      "question": "নিবন্ধন শুরুর জন্য কোথায় ক্লিক করবো?"
+    },
+    "registration_start_country_select": {
+      "question": "রেজিস্ট্রেশন প্রসেসের প্রথম অ্যাকশন কী?"
+    },
+    "registration_steps_count": {
+      "question": "পোস্টাল ভোট বিডি-তে নিবন্ধন পর্যায় কটি আছে?"
+    },
+    "reigister_as_new_voter_but_birth_registration_different_address": {
+      "question": "আমার জন্ম নিবন্ধন অন্য এলাকায়, কি নতুন ভোটার হতে পারবো?"
+    },
+    "reissue_apply_why_pending_and_urgent_reissue_seven_days_over": {
+      "question": "রি-ইস্যু আবেদন করছিলাম আর কতদিন লাগে?"
+    },
+    "reissue_supporting_document": {
+      "question": "এনআইডি রি-ইস্যুর সময় কি কি লাগবে?"
+    },
+    "relogin_credentials_required": {
+      "question": "লগআউট-পর লগইন করতে কী কী তথ্য দিতে হবে?"
+    },
+    "repeat_again": {
+      "question": "আবার কন"
+    },
+    "representative_contact_outside_business_hours": {
+      "question": "৮PM পার হলে ৯ চাপা কি কার্যকর?"
+    },
+    "request_for_clear_pronunciation": {
+      "question": "আসল কথা কী?"
+    },
+    "request_for_feedback_or_suggestions": {
+      "question": "শেষ করলাম"
+    },
+    "rocket_mfs_payment_process": {
+      "question": "DBBL রকেটে NID fee payment-এর ধাপ কী কী?"
+    },
+    "security_best_practices": {
+      "question": "ডাক ভোট অ্যাপের সেফটি মেনে চলতে কী করতে হয়?"
+    },
+    "security_check_failed": {
+      "question": "PostalVoteBD-তে সিকিউরিটি পাস না হলে কোন ধাপ নেব?"
+    },
+    "selfie_capture_guidelines": {
+      "question": "PVBD-তে সেলফি নেওয়ার হেল্পলাইন গাইডলাইনটা কী?"
+    },
+    "selfie_required_reason": {
+      "question": "আবেদন যাচাইয়ে সেলফির ভূমিকা কী?"
+    },
+    "sem_app_info_01": {
+      "question": "Smart Election Management BD কি?"
+    },
+    "sem_app_info_02": {
+      "question": "SEM BD অ্যাপ ডাউনলোডের লিংক/স্টোর কোথায়?"
+    },
+    "sem_app_info_03": {
+      "question": "এই অ্যাপের কনটেন্টগুলো কী কী?"
+    },
+    "sem_app_info_04": {
+      "question": "SEM BD চালু করার উদ্দেশ্য কী ছিল?"
+    },
+    "sem_app_info_05": {
+      "question": "এ অ্যাপটা কি সকলের প্রবেশাধিকারযুক্ত?"
+    },
+    "sem_app_info_06": {
+      "question": "নির্বাচন কর্মকর্তার জন্য Smart EM BD-এর উপযোগিতা কী?"
+    },
+    "sem_app_info_07": {
+      "question": "SEMB কিসের মাধ্যমে স্বচ্ছতা উন্নত করে?"
+    },
+    "sem_app_info_08": {
+      "question": "এটা কি অনলাইন বেইসড টুল?"
+    },
+    "sem_app_info_09": {
+      "question": "SEM BD মোবাইল অ্যাপে নিজের তথ্য যাচাইয়ের নিয়ম কী?"
+    },
+    "sem_app_info_10": {
+      "question": "Smart Election Management BD অ্যাপটি কে তদারকি করে?"
+    },
+    "sem_app_info_11": {
+      "question": "ভোটগ্রহণ কর্মকর্তারা এই অ্যাপটি দিয়ে কী করেন, সংক্ষেপে বলবেন?"
+    },
+    "sem_app_info_12": {
+      "question": "SEMBD কি সব লেভেলের নির্বাচন কভারেজ দেয়?"
+    },
+    "sem_app_info_13": {
+      "question": "আজ ভোটদানের রেট দেখবো কীভাবে?"
+    },
+    "sem_app_info_14": {
+      "question": "এখানে voter UID কি NID নাম্বারই?"
+    },
+    "service_provided": {
+      "question": "আপনার সেবা সম্পর্কে বলুন।"
+    },
+    "show_password": {
+      "question": "PVBD লগইনে পাসওয়ার্ড রিভিল করতে কী করতে হয়?"
+    },
+    "signature_correction": {
+      "question": "সাইন চেঞ্জ করার নিয়ম কী?"
+    },
+    "smart_card_collect_by_other": {
+      "question": "কিভাবে আমার চিপসহ কার্ড অন্য কেউ পাবে?"
+    },
+    "smart_card_collection_fees": {
+      "question": "স্মার্ট কার্ড কত টাকার?"
+    },
+    "smart_card_distributed_in_my_area_but_my_card_not_received": {
+      "question": "কার্ড বিতরণে আমারটা কেন কাউন্ট হয়নি?"
+    },
+    "smart_card_fee": {
+      "question": "স্মার্ট কার্ড কত টাকা লাগে?"
+    },
+    "smart_card_from_where": {
+      "question": "স্মার্ট এনআইডি নিতাম কই?"
+    },
+    "smart_card_lost_how_to_get_new_one_again": {
+      "question": "স্মার্ট কার্ড মিসিং, আবার কি করে পাবো?"
+    },
+    "smart_card_lost_reissue": {
+      "question": "স্মার্ট এনআইডি হারিয়ে কপি পাওয়া যাবে কি?"
+    },
+    "smart_card_print_problem": {
+      "question": "কেন ডিজিটাল কার্ডের ছাপা বন্ধ থাকে?"
+    },
+    "smart_card_printing_status_sms_how": {
+      "question": "স্মার্ট কার্ড স্ট্যাটাস SMS পরিষেবার নম্বর কী?"
+    },
+    "smart_card_ready_sms": {
+      "question": "চিপ এনআইডি ছাপা হলে কি এসএমএস করা হয়?"
+    },
+    "smart_card_selected_but_get_pdf": {
+      "question": "চিপ কার্ড রি-প্রিন্ট চাইলে পিডিএফই কেন?"
+    },
+    "smart_card_status": {
+      "question": "স্মার্ট কার্ডের স্ট্যাটাস কি?"
+    },
+    "sms_after_picture_how_many_days": {
+      "question": "ছবি তোলার কতদিন পর এসএমএস পাবো?"
+    },
+    "softwere_bug_in_card_processing_system": {
+      "question": "রি-ইস্যু ফি রিডিমড দেখিয়ে ফি চাইছে—এটা কেন?"
+    },
+    "spouse_name_correction_new": {
+      "question": "কার্ড এ ওয়াইফ এর নাম ভুল কি করি?"
+    },
+    "ssc_certificate_for_correction": {
+      "question": "আমি এসএসসি ফেল করেছি, কিন্তু সনদ চাইছে, কি করি?"
+    },
+    "strong_password_importance": {
+      "question": "পোস্টাল ভোট বিডি অ্যাপ শক্ত পাসওয়ার্ড চায় কেন?"
+    },
+    "ten_digit_nid_password_changing_problem": {
+      "question": "বিকাশ পিন রিসেট করতে ১০-ডিজিট এনআইডি মেলে না—উপায় কী?"
+    },
+    "tin_number_correct_or_add_document": {
+      "question": "এনআইডি কার্ডে কর আইডি যোগ করার কাগজপত্র কী?"
+    },
+    "together_present_and_permanent_address_change": {
+      "question": "এক আবেদনেই কি উভয় ঠিকানা সংশোধন হবে?"
+    },
+    "tracking_status_meaning": {
+      "question": "পোস্টাল ভোট প্রগতি স্ট্যাটাস বোঝার গাইডলাইনটা কী?"
+    },
+    "unable_to_answer": {
+      "question": "ভোটের ফল"
+    },
+    "underaged_card_holder_to_voter": {
+      "question": "কমবয়সে NID করেছিলাম—ভোটার হব কবে?"
+    },
+    "unexpected_online_problem": {
+      "question": "এনআইডি সেবায় বার্তা: “অপ্রত্যাশিত”—উপায় কী?"
+    },
+    "updated_nid_after_correction": {
+      "question": "সংশোধিত আইডি কার্ড পাব কোথা থেকে?"
+    },
+    "utility_bill_not_available_for_address_proof": {
+      "question": "ইউটিলিটি বিল নাই—পিতামাতার বিল ও কি কি কাগজ যথেষ্ট?"
+    },
+    "verification_completion_notification": {
+      "question": "ভেরিফাই হয়ে গেলে কীভাবে নোটিফাইড হব?"
+    },
+    "verification_in_progress_app_close": {
+      "question": "ভেরিফাই করার সময় কি অ্যাপ স্যুইচ করা যায়?"
+    },
+    "verification_in_progress_wait": {
+      "question": "আবেদন রিভিউতে; এ সময়ে আমার কী করা দরকার?"
+    },
+    "verification_time": {
+      "question": "আবেদন জমা দিয়ে দিয়েছি, যাচাই কবে শেষ হবে?"
+    },
+    "video_end_next_step": {
+      "question": "ভিডিওর শেষ ফ্রেম দেখার পর কী হবে?"
+    },
+    "video_tutorial_why": {
+      "question": "ভিডিওটা কেনই বা দেখবো—কী শিখব এতে?"
+    },
+    "vote_tracking_definition": {
+      "question": "ট্র্যাকিং অপশনটি কি সময় নির্ভর?"
+    },
+    "voter_area_change": {
+      "question": "নতুন জায়গায় ভোটার হবো কিভাবে?"
+    },
+    "voter_area_change_not_reflected": {
+      "question": "অনুমোদিত হলেও eNID-এ ঠিকানা আগের—কী করবো?"
+    },
+    "voter_area_change_ongoing": {
+      "question": "ঠিকানা বদল রিভিউ স্টেজে—কি তথ্য সংশোধন দেয়া যায় না?"
+    },
+    "voter_area_change_online": {
+      "question": "অনলাইনে কি ভোটার থানার বদলি করা যায়?"
+    },
+    "voter_area_query": {
+      "question": "ভোটার এলাকা নাম্বার কই থেকে জানমু?"
+    },
+    "voter_card_damaged": {
+      "question": "ভোটার আইডির ছবি অদৃশ্য—ডুপ্লিকেটে GD প্রয়োজন?"
+    },
+    "voter_halnagad_registration_not_done": {
+      "question": "ভোটার তালিকা আপডেটে ভুলে যাই—এখন কী করণীয়?"
+    },
+    "voter_migration_done_now_what_to_do_for_reissue": {
+      "question": "মাইগ্রেশনের পর রি-ইস্যুর ধাপগুলো কী?"
+    },
+    "voter_slip_lost_how_to_get_new_card": {
+      "question": "স্লিপ ছাড়া এনআইডি কার্ড তোলা যাবে?"
+    },
+    "voter_slip_lost_how_to_get_nid": {
+      "question": "এনআইডি পুনঃইস্যু করার নিয়মাবলি কী?"
+    },
+    "voting_precautions": {
+      "question": "পোস্টাল ভোটিংয়ের সময় ভুল এড়াতে কী কী করব?"
+    },
+    "vpn_not_allowed": {
+      "question": "ভিপিএনসহ সংযোগে Postal BD কি কাজ করে?"
+    },
+    "warning_to_prank_caller": {
+      "question": "তুই চুপ কর"
+    },
+    "way_to_cancel_correction_application": {
+      "question": "সংশোধন আবেদন বাতিল করার পদ্ধতি কী?"
+    },
+    "weak_password_risk": {
+      "question": "Postal Vote BD লগইনে দুর্বল পাসওয়ার্ডের প্রভাব কী?"
+    },
+    "when_to_seek_help": {
+      "question": "স্টেপগুলো ঝাপসা লাগলে কবে হেল্প চাইব?"
+    },
+    "whether_nid_card_required_for_dual_citizenship": {
+      "question": "ডুয়াল সিটিজেনশিপ নেই—এনআইডি হবে কি?"
+    },
+    "whom_to_communicate_for_dual_citizenship_certificate": {
+      "question": "দ্বৈত নাগরিকত্ব সনদ কাকে আবেদন করি?"
+    },
+    "wish_to_create_nid_smart_card_new": {
+      "question": "নতুন ভোটার হতে চাই?"
+    },
+    "wrong_address_consequence": {
+      "question": "এড্রেসে ভুল থাকলে কি কোনো ব্যালট পাবো?"
+    },
+    "wrong_info_penalty": {
+      "question": "পোস্টাল ভোট অ্যাপে পুনঃপুনঃ মিথ্যা তথ্য দিলে কী হয়?"
+    },
+    "wrong_information_in_online_application_what_to_do": {
+      "question": "আবেদনের ভুল সাবমিট হয়ে গেলে রেমেডি কী?"
+    },
+    "wrong_mobile_number_consequence": {
+      "question": "পোস্টাল ভোটে নম্বর ভুল এন্ট্রি করলে কি ওটিপি না পেয়ে আটকে যাবো?"
+    },
+    "wrong_otp_registration": {
+      "question": "OTP সেটে ভুল দিলে কীভাবে সংশোধন করব?"
+    },
+    "wrong_password_in_registration": {
+      "question": "লগইনে গোপন কোড ভুল দেখায়—কী করবো?"
+    },
+    "wrongly_dead_declared": {
+      "question": "বউর নামের আগে মৃত—সংশোধনে কী লাগবো?"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "UAE": {
+    "Dubai": "Consulate General of Bangladesh, Dubai, UAE\n Villa No#36 - 145 3rd St - Deira - Dubai - United Arab Emirates",
+    "Abudhabi": "Embassy of Bangladesh, Abu Dhabi Villa No. 46,48, Sector. 19, Zone. W31, Al Jawwalah St, Al Saadah Area, P.O. Box 2504, Abu Dhabi, UAE"
+  },
+  "Malaysia": {
+    "Malaysia": "Bangladesh High Commission, Kuala Lumpur, Malaysia (HQ) No-5, Lot 9 & 10, Jalan Sultan Yahya Petra, Malaysian Police Training Centre, 54100 Kuala Lumpur, Federal Territory of Kuala Lumpur, Malaysia"
+  },
+  "Kuwait": {
+    "Kuwait": "Bangladesh Embassy, Kuwait Messila, Block-7, Street-16, House-91 & 93 PO Box-26607, Code-13084"
+  },
+  "Qatar": {
+    "Qatar": "The Embassy of Bangladesh, Doha, Qatar, Plot No. 5, Street No. 30, Diplomatic Area, Al-Sadu, Doha, Qatar"
+  },
+  "United Kingdom": {
+    "London": "Bangladesh High Commission, London\n 28 Queens Gate, London, SW7 5JA",
+    "Manchester": "Bangladesh Assistant High Commission, Manchester\n Edge Ln, Droylsden, Manchester M43 6BB, UK",
+    "Birmingham": "Bangladesh Assistant High Commission, Birmingham\n 4th Floor, The Southside Building, 31 Hurst St, Birmingham B5 4BD, United Kingdom"
+  },
+  "Canada": {
+    "Ottawa": "High Commission of Bangladesh in Ottawa, Canada\n 350 Sparks Street, Suite # 1100. Ottawa, ON K1R 7S8 Canada",
+    "Toronto": "Consulate General of Bangladesh, Toronto, Canada.\n Atria- II, 2235 Sheppard Ave E Suite# 1505, Toronto, ON M2J 5G1, Canada"
+  },
+  "Saudi Arabia": {
+    "Riyadh": "Embassy of Bangladesh Riyadh, 8039 Dareen Street, Diplomatic Quarter, Riyadh",
+    "Jeddah": "Consulate General of Bangladesh - Jeddah\n F6G9+XMM, Bab Al Khalil, Al-Nazlah Al-Sharqiyah, Jeddah 22335, Saudi Arabia"
+  },
+  "Australia": {
+    "Canberra": "Bangladesh High Commission, Canberra\n Culgoa Circuit, O'Malley, ACT 2606, Australia",
+    "Sydney": "Consulate General of the People's Republic of Bangladesh, Sydney\n  Suite 2, Level 1, 189 Kent Street, Sydney, NSW 2000, Australia."
+  },
+  "Italy": {
+    "Rome": "Embassy of the People's Republic of Bangladesh in Rome, Italy\n Via dell'Antartide, 5-7, 00144 Roma RM, Italy",
+    "Milan": "Consulate General of Bangladesh, Milan\n Via Giambellino, 7, 20146 Milan, Italy."
+  }
+}

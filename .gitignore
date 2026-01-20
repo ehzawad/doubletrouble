@@ -1,0 +1,124 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+evaluation_logs/
+
+# Production tracking files
+mapped_queries.csv
+irrelevant_questions.csv
+
+# Lock files
+*.lock
+
+# ============================================================
+# AUTO-GENERATED BINARY FILES (never commit these)
+# ============================================================
+
+# PyTorch models
+*.pth
+
+# Pickle files
+*.pkl
+
+# FAISS indices
+*.index
+*.bin
+
+# Numpy arrays
+*.npy
+*.npz
+
+# ============================================================
+# MODEL & CACHE DIRECTORIES (auto-generated, large)
+# ============================================================
+
+# Downloaded/cached embedding model
+multilingual-e5-large-instruct/
+
+# ALL auto-generated models, caches, embeddings
+full_dataset/models/
+
+# N-gram features (auto-generated JSON, can be 50MB+)
+full_dataset/features/
+
+# ============================================================
+# RUNTIME CACHE FILES
+# ============================================================
+
+# Dataset fingerprint cache
+full_dataset/.dataset_fingerprint_cache.json
+
+# Backup files from auto-deduplication
+full_dataset/*_backup_*.csv
+
+# ============================================================
+# TESTING & DEVELOPMENT TOOLS
+# ============================================================
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Type checker cache
+.mypy_cache/
+
+# ============================================================
+# PYTHON PACKAGING
+# ============================================================
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# ============================================================
+# JUPYTER NOTEBOOKS
+# ============================================================
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# ============================================================
+# ENVIRONMENT & SECRETS
+# ============================================================
+
+# Environment files (API keys, secrets)
+.env
+.env.local
+.env.*.local
+
+# ============================================================
+# CLAUDE WORKSPACE
+# ============================================================
+
+# Claude workspace (personal settings)
+.claude/

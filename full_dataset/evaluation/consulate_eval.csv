@@ -1,0 +1,20 @@
+question,tag
+বিদেশে বসবাসরত বাংলাদেশীদের এনআইডি বা ভোটার নিবন্ধনের জন্য করণীয় কি?,foreign_resident_card_registration_process
+প্রবাসে বসবাসকারীদের এনআইডি বা ভোটার নিবন্ধনের জন্য কি করতে হবে?,foreign_resident_card_registration_process
+এ পর্যন্ত কোন কোন দেশে ভোটার নিবন্ধনের অনুমতি দেওয়া হয়েছে।,foreign_resident_card_registration_query_country_limitation
+কোন কোন দেশে প্রবাসী ভোটার নিবন্ধন করা হয়?,foreign_resident_card_registration_query_country_limitation
+"আমি xxxxxxx দেশে আছি, এখানে কি ভোটার নিবন্ধন করা হয়?",foreign_resident_card_registration_query_country_limitation
+কোন কোন দেশ থেকে এনআইডি বা ভোটার নিবন্ধন করা যায়?,foreign_resident_card_registration_query_country_limitation
+দূতাবাসে ভোটার নিবন্ধন করতে হলে কি কি কাগজপত্র লাগে?,foreign_resident_card_registration_required_documents
+প্রবাসী ভোটার হতে হলে কি কি কাগজপত্র লাগে?,foreign_resident_card_registration_required_documents
+"আমি বাংলাদেশে ভোটার হয়েছিলাম, এখন কি প্রবাসেও ভোটার হতে হবে?",foreign_resident_multiple_registration_new
+প্রবাসী এনআইডি বা ভোটার নিবন্ধনের জন্য এম্বাসী/দূতাবাসে আবেদন জমা দিয়ে এসেছি। বর্তমান অবস্থা কি?,nrb_application_status
+আমার পাসপোর্টের মেয়াদ শেষ হয়ে গেছে। আমি কি প্রবাস থেকে এনআইডি বা ভোটার নিবন্ধনের আবেদন করতে পারবো?,foreign_resident_passport_expaired_card_registration_process
+প্রবাসী এনআইডি বা ভোটার নিবন্ধনের জন্য এম্বাসী/দূতাবাসে আবেদন জমা দিয়ে এসেছি। বর্তমান অবস্থা কি?,nrb_application_status
+আমার পাসপোর্টের মেয়াদ শেষ হয়ে গেছে। আমি কি প্রবাস থেকে এনআইডি বা ভোটার নিবন্ধনের আবেদন করতে পারবো?,foreign_resident_passport_expaired_card_registration_process
+"এম্বাসী/দূতাবাসে বায়োমেট্রিক প্রদান করেছি, এখন কি করণীয়?",foreign_resident_action_after_biometrics_new
+"প্রবাসে ছবি তুলেছিলাম, এম্বাসিতে যোগাযোগ করলে বলেছে উপজেলা থেকে তদন্ত পাঠায়নি। কি করণীয়?",foreign_resident_card_picture_done_not_inquery_from_upzilla_new
+"প্রবাসে/ বিদেশে ছবি তুলেছিলাম, উপজেলা থেকে তদন্ত করে অনুমোদন করেছে, কিন্তু এখনও মেসেজ পাইনি।",foreign_resident_card_picture_done__inquery_done_no_msg_new
+প্রবাসী এনআইডি বা ভোটার নিবন্ধনের জন্য এম্বাসী/দূতাবাসে আবেদন করেছি। স্মার্ট কার্ড কীভাবে পাবো?,foreign_resident_card_collection
+প্রবাসী এনআইডি বা ভোটার নিবন্ধনের জন্য এম্বাসী/দূতাবাসে আবেদন করেছি। আবেদন Reject করে দিয়েছে। কেনো?,foreign_resident_card_registration_rejected
+প্রবাসী এনআইডি বা ভোটার নিবন্ধনের জন্য এম্বাসী/দূতাবাসে আবেদন করেছি। এখনো Adjudication Pending অবস্থায় আছে। কি করণীয়?,foreign_resident_nid_adjudication_pending
