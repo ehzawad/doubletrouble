@@ -1,7 +1,6 @@
-# EC FAQ Bot
+#FAQ Bot
 
-FastAPI-based RAG chatbot for Bangladesh Election Commission NID and voter
-registration queries. Uses E5 embeddings, a tag classifier, and optional
+FastAPI-based RAG chatbot for FAQ queries. Uses E5 embeddings, a tag classifier, and optional
 LLM-based routing for low-confidence cases.
 
 ## Installation
